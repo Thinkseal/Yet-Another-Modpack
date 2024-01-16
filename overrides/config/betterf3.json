@@ -138,7 +138,6 @@
 			"total_entities_color": 16755200,
 			"lines": {
 				"glares": false,
-				"rascals": false,
 				"underground_water_creature": false,
 				"ambient": false,
 				"axolotls": false,

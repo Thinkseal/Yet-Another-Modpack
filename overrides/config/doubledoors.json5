@@ -3,11 +3,11 @@
 	"enableRecursiveOpening": true,
 	// How many blocks the recursive function should search when 'enableRecursiveOpening' is enabled.
 	// min: 1, max: 64
-	"recursiveOpeningMaxBlocksDistance": 10,
+	"recursiveOpeningMaxBlocksDistance": 5,
 	// When enables, the mod works with double doors.
 	"enableDoors": true,
 	// When enables, the mod works with double fence gates.
-	"enableFenceGates": true,
+	"enableFenceGates": false,
 	// When enables, the mod works with double trapdoors.
-	"enableTrapdoors": true
+	"enableTrapdoors": false
 }

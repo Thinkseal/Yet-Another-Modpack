@@ -1,6 +1,6 @@
 {
   "doSightChecksFlag": true,
-  "rotatePlayer": false,
+  "rotatePlayer": true,
   "excludeTab": [
     "tiered:reforging_station",
     "#techreborn:block_entities_without_inventories",

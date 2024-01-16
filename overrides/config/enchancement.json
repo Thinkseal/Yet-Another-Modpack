@@ -43,7 +43,7 @@
   "experienceLevelCost": 5,
   "lapisLazuliCost": 5,
   "singleEnchantmentMode": false,
-  "singleLevelMode": true,
+  "singleLevelMode": false,
   "allowInfinityOnCrossbows": true,
   "allTridentsHaveLoyalty": true,
   "channelingIgnitesOnMelee": true,
