@@ -1,6 +1,6 @@
 version:3120
 toggleCrawl:false
-quilt_available_resource_packs:["black_icons","classic_icons","continuity/default","continuity/glass_pane_culling_fix","enchancement/alternate_dash","programer_art","vanilla","visualoverhaul/coloredwaterbucket","visualoverhaul/fancyfurnace","visualoverhaul/nobrewingbottles","visualoverhaul/rounddiscs","white_icons","wilderwild/new_main_menu","wilderwild/old_wilder_wild_panoramas","betterbeds/connectedbeds","betterbeds/fancybeds","create/legacy_copper","extended_drawers/alt","extended_drawers/dev","railways/green_signals","railways/legacy_semaphore","vinery/bushy_leaves","axolotlbuckets/axolotl-buckets-small","defaultresources","missingWildsCompat","file/FreshAnimations_v1.8.zip"]
+quilt_available_resource_packs:["black_icons","classic_icons","continuity/default","continuity/glass_pane_culling_fix","enchancement/alternate_dash","programer_art","vanilla","visualoverhaul/coloredwaterbucket","visualoverhaul/fancyfurnace","visualoverhaul/nobrewingbottles","visualoverhaul/rounddiscs","white_icons","wilderwild/new_main_menu","wilderwild/old_wilder_wild_panoramas","betterbeds/connectedbeds","betterbeds/fancybeds","create/legacy_copper","extended_drawers/alt","extended_drawers/dev","railways/green_signals","railways/legacy_semaphore","vinery/bushy_leaves","axolotlbuckets/axolotl-buckets-small","defaultresources","missingWildsCompat","file/FreshAnimations_v1.8.zip","enchancement/alternate_gale"]
 autoJump:true
 autoSuggestions:true
 chatColors:true
@@ -13,7 +13,7 @@ discrete_mouse_scroll:false
 invertYMouse:false
 realmsNotifications:true
 reducedDebugInfo:false
-showSubtitles:false
+showSubtitles:true
 directionalAudio:true
 touchscreen:false
 fullscreen:false
@@ -39,7 +39,7 @@ ao:2
 prioritizeChunkUpdates:0
 biomeBlendRadius:7
 renderClouds:"true"
-resourcePacks:["vanilla","visualoverhaul/coloredwaterbucket","visualoverhaul/nobrewingbottles","visualoverhaul/rounddiscs","wilderwild/new_main_menu","defaultresources","missingWildsCompat","axolotlbuckets/axolotl-buckets-small","visualoverhaul/fancyfurnace","file/FreshAnimations_v1.8.zip"]
+resourcePacks:["vanilla","wilderwild/new_main_menu","continuity/default","visualoverhaul/nobrewingbottles","visualoverhaul/rounddiscs","defaultresources","missingWildsCompat","visualoverhaul/fancyfurnace","file/FreshAnimations_v1.8.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -73,7 +73,7 @@ skipMultiplayerWarning:true
 skipRealms32bitWarning:false
 hideMatchedNames:true
 joinedFirstServer:true
-hideBundleTutorial:false
+hideBundleTutorial:true
 syncChunkWrites:false
 showAutosaveIndicator:true
 allowServerListing:true
@@ -118,6 +118,10 @@ key_key.cosmetica.snipe:key.mouse.middle
 key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.l
 key_key.do_a_barrel_roll.toggle_thrust:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
+key_key.enchancement.dash:key.keyboard.left.shift
+key_key.enchancement.slam:key.keyboard.left.control
+key_key.enchancement.slide:key.keyboard.left.control
+key_key.enchancement.strafe:key.keyboard.left.control
 key_key.crawl:key.keyboard.unknown
 key_key.createbigcannons.pitch_mode:key.keyboard.c
 key_key.createbigcannons.fire_controlled_cannon:key.mouse.left
@@ -191,7 +195,7 @@ key_keybind.name.EMOTE_SLOT_6:key.keyboard.unknown
 key_keybind.name.EMOTE_SLOT_7:key.keyboard.unknown
 key_keybind.name.EMOTE_SLOT_8:key.keyboard.unknown
 key_keybind.name.ZOOM:key.keyboard.c
-soundCategory_master:0.5029084
+soundCategory_master:0.36235735
 soundCategory_music:0.021008866
 soundCategory_record:1.0
 soundCategory_weather:1.0

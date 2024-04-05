@@ -12,7 +12,10 @@
     "journeymap.client.ui.fullscreen.menu.PopupMenu": true,
     "satisfyu.vinery.client.gui.FermentationBarrelGui": true,
     "com.supermartijn642.core.gui.WidgetContainerScreen": true,
-    "gg.essential.gui.emotes.EmoteWheel": true
+    "gg.essential.gui.emotes.EmoteWheel": true,
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
+    "potionstudios.byg.client.gui.screen.HypogealImperiumScreen": true,
+    "net.minecraft.class_4895": true
   },
   "hideBackground": {
     "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
@@ -24,6 +27,9 @@
     "me.fzzyhmstrs.amethyst_imbuement.screen.CrystalAltarScreen": true,
     "satisfyu.vinery.client.gui.FermentationBarrelGui": true,
     "com.supermartijn642.core.gui.WidgetContainerScreen": true,
-    "vazkii.patchouli.client.book.gui.GuiBookIndex": true
+    "vazkii.patchouli.client.book.gui.GuiBookIndex": true,
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
+    "potionstudios.byg.client.gui.screen.HypogealImperiumScreen": true,
+    "net.minecraft.class_4895": true
   }
 }
