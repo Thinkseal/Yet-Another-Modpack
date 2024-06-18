@@ -40,12 +40,12 @@
 			"name_color": 43775,
 			"value_color": 16777045,
 			"lines": {
-				"id_fluid": false,
+				"id_fluid": true,
 				"fluid_tags": false,
 				"block_states": true,
 				"targeted_block": true,
 				"block_tags": false,
-				"id_block": false,
+				"id_block": true,
 				"nothing": true,
 				"nothing2": false,
 				"targeted_fluid": true,
@@ -138,6 +138,7 @@
 			"total_entities_color": 16755200,
 			"lines": {
 				"glares": false,
+				"rascals": false,
 				"underground_water_creature": false,
 				"ambient": false,
 				"axolotls": false,
@@ -162,7 +163,7 @@
 			"lines": {
 				"ambient_sounds": false,
 				"sounds": true,
-				"mood": true
+				"mood": false
 			},
 			"enabled": true
 		}
