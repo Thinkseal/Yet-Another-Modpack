@@ -1,5 +1,0 @@
-Fabric Language Kotlin
-Copyright 2023 FabricMC
-
-This project includes software developed by
-FabricMC (https://fabricmc.net/).
