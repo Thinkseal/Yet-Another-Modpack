@@ -15,7 +15,11 @@
     "gg.essential.gui.emotes.EmoteWheel": true,
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
     "potionstudios.byg.client.gui.screen.HypogealImperiumScreen": true,
-    "net.minecraft.class_4895": true
+    "net.minecraft.class_4895": true,
+    "io.github.apace100.origins.screen.ChooseOriginScreen": true,
+    "io.github.apace100.origins.screen.WaitForNextLayerScreen": true,
+    "me.jellysquid.mods.sodium.client.gui.SodiumOptionsGUI": true,
+    "net.coderbot.iris.gui.screen.ShaderPackScreen": true
   },
   "hideBackground": {
     "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
