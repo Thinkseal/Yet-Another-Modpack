@@ -545,6 +545,9 @@ mode = "fancy"
 				he_shell = true
 				bag_of_grapeshot = true
 
+			[light_sources.settings.entities.biomeswevegone]
+				oddion = true
+
 			[light_sources.settings.entities.impaled]
 				elder_trident = true
 				hellfork = true
@@ -645,6 +648,7 @@ mode = "fancy"
 
 			[light_sources.settings.entities.promenade]
 				sunken_skeleton = true
+				capybara = true
 				duck = true
 				lush_creeper = true
 
@@ -681,6 +685,7 @@ mode = "fancy"
 				chest_bubbler = true
 				ancient_horn_projectile = true
 				sculk_spreader = true
+				crab = true
 				tumbleweed = true
 				coconut = true
 
@@ -704,6 +709,7 @@ mode = "fancy"
 				crystal_golem = true
 				freezing_entity = true
 				basic_hamster = true
+				sardonyx_fragment = true
 				glistering_trident = true
 				soul_missile_entity = true
 				player_fangs_entity = true
