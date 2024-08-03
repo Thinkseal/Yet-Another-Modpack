@@ -683,6 +683,7 @@ mode = "fancy"
 				firefly = true
 				jellyfish = true
 				chest_bubbler = true
+				ostrich = true
 				ancient_horn_projectile = true
 				sculk_spreader = true
 				crab = true
