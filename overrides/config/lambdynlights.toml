@@ -547,6 +547,7 @@ mode = "fancy"
 
 			[light_sources.settings.entities.biomeswevegone]
 				oddion = true
+				man_o_war = true
 
 			[light_sources.settings.entities.impaled]
 				elder_trident = true

@@ -1,0 +1,13 @@
+{
+  "allowMovement": {
+    "net.minecraft.class_434": true,
+    "journeymap.client.ui.fullscreen.Fullscreen": true,
+    "net.minecraft.class_433": true,
+    "io.github.bumblesoftware.fastload.client.BuildingTerrainScreen": true,
+    "journeymap.client.ui.fullscreen.menu.PopupMenu": true,
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true
+  },
+  "hideBackground": {
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true
+  }
+}
