@@ -409,6 +409,7 @@ mode = "fancy"
 				bat = true
 				husk = true
 				experience_bottle = true
+				camel = true
 				rabbit = true
 				firework_rocket = true
 				silverfish = true
