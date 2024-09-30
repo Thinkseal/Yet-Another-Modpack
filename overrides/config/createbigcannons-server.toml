@@ -1,3 +1,4 @@
+
 #.
 #These values affect the extent of cannon failure.
 [failure]
@@ -229,6 +230,8 @@
 	#Range: > 3
 	maxLoaderLength = 64
 
+	[kinetics.stressValues]
+
 		#.
 		#These values affect the stress of Create Big Cannons' mechanical blocks.
 		[kinetics.stressValues.v2]
@@ -272,3 +275,4 @@
 	#Maximum reach of a Cannon Builder.
 	#Range: > 2
 	maxCannonBuilderRange = 32
+

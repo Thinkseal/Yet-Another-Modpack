@@ -1,3 +1,4 @@
+
 #.
 #Client-only settings - If you're looking for general settings, look inside your worlds serverconfig folder!
 [client]
@@ -76,3 +77,4 @@
 		#Journeymap train overlay old marker removal check time
 		#Range: 10 ~ 1200
 		removeObsoleteRate = 200
+

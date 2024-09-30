@@ -1,3 +1,4 @@
+
 #Server configuration settings for Ritchie's Projectile Library
 [server]
 	#The maximum amount of chunks forced to load during a single tick. Set to 0 to force load unlimited chunks.
@@ -14,3 +15,4 @@
 	#The maximum amount of chunks that can be processed for loading each tick.
 	#Range: 1 ~ 256
 	maxChunksLoadedEachTick = 32
+
