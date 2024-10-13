@@ -679,6 +679,7 @@ mode = "fancy"
 				mauler = true
 				iceologer = true
 				wildfire = true
+				crab = true
 				rascal = true
 
 			[light_sources.settings.entities.wilderwild]
