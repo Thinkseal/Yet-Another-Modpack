@@ -5,7 +5,9 @@
     "net.minecraft.class_433": true,
     "io.github.bumblesoftware.fastload.client.BuildingTerrainScreen": true,
     "journeymap.client.ui.fullscreen.menu.PopupMenu": true,
-    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
+    "io.github.apace100.origins.screen.ChooseOriginScreen": true,
+    "io.github.apace100.origins.screen.WaitForNextLayerScreen": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true
