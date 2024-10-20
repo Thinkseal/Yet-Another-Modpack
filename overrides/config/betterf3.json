@@ -30,6 +30,7 @@
 				"memory_usage": true,
 				"allocated_memory": true,
 				"cpu": false,
+				"gpu_utilization": true,
 				"time": false,
 				"gpu": false
 			},
@@ -146,6 +147,7 @@
 				"wilderwildjellyfish": false,
 				"entities": true,
 				"water_creature": false,
+				"wilderwildcrab": false,
 				"wilderwildfireflies": false,
 				"wilderwildtumbleweed": false,
 				"particles": false,
