@@ -83,33 +83,11 @@
 			"name": "coords",
 			"name_color": 16733525,
 			"lines": {
-				"chunk_coords": true,
+				"chunk_coords": false,
 				"player_coords": true,
 				"block_coords": false,
 				"chunk_relative_coords": false
 			},
-			"enabled": true
-		}, 
-		{
-			"name": "chunks",
-			"chunks_disabled_color": 16733525,
-			"name_color": 43775,
-			"value_color": 16777045,
-			"total_chunks_color": 16755200,
-			"lines": {
-				"chunk_file": false,
-				"available_buffers": false,
-				"loaded_chunks_server": true,
-				"forceloaded_chunks": false,
-				"chunk_culling": false,
-				"pending_uploads": false,
-				"pending_chunks": false,
-				"loaded_chunks": true,
-				"spawn_chunks": false,
-				"client_chunk_cache": false,
-				"chunk_sections": false
-			},
-			"chunks_enabled_color": 5635925,
 			"enabled": true
 		}, 
 		{
@@ -121,13 +99,13 @@
 				"biome": true,
 				"rotation": true,
 				"facing": true,
-				"slime_chunk": true,
-				"local_difficulty": true,
+				"slime_chunk": false,
+				"local_difficulty": false,
 				"day_ticks": false,
 				"days_played": true,
 				"dimension": false,
 				"highest_block": false,
-				"highest_block_server": true,
+				"highest_block_server": false,
 				"light_server": true
 			},
 			"enabled": true

@@ -10,22 +10,39 @@
 		[light_sources.settings.entities]
 
 			[light_sources.settings.entities.minecraft]
-				item = true
 				chicken = true
+				axolotl = true
+				trader_llama = true
+				cow = true
+				chest_minecart = true
 				slime = true
 				pig = true
 				skeleton = true
 				bat = true
 				rabbit = true
 				zombie = true
-				glow_squid = true
-				squid = true
 				drowned = true
+				sheep = true
+				player = true
+				item = true
+				stray = true
+				turtle = true
+				salmon = true
+				wandering_trader = true
+				zombie_villager = true
+				goat = true
+				chest_boat = true
+				polar_bear = true
+				vindicator = true
+				evoker = true
+				cave_spider = true
+				glow_squid = true
+				witch = true
+				cod = true
+				squid = true
 				spider = true
 				creeper = true
-				sheep = true
 				enderman = true
-				player = true
 
 			[light_sources.settings.entities.promenade]
 				duck = true

@@ -10,9 +10,27 @@
     "io.github.apace100.origins.screen.WaitForNextLayerScreen": true,
     "me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen": true,
     "de.maxhenkel.voicechat.gui.onboarding.IntroductionOnboardingScreen": true,
-    "com.terraformersmc.modmenu.gui.ModsScreen": true
+    "com.terraformersmc.modmenu.gui.ModsScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "net.minecraft.class_4895": true,
+    "juuxel.adorn.client.gui.screen.DrawerScreen": true,
+    "slexom.animal_feeding_trough.platform.common.screen.FeedingTroughScreen": true,
+    "com.simibubi.create.content.schematics.cannon.SchematicannonScreen": true,
+    "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
+    "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
+    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true
   },
   "hideBackground": {
-    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true
+    "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
+    "net.minecraft.class_4895": true,
+    "juuxel.adorn.client.gui.screen.DrawerScreen": true,
+    "slexom.animal_feeding_trough.platform.common.screen.FeedingTroughScreen": true,
+    "com.simibubi.create.content.schematics.cannon.SchematicannonScreen": true,
+    "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
+    "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
+    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true
   }
 }

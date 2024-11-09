@@ -153,7 +153,7 @@ key_key.enchancement.slide:key.keyboard.left.control
 key_key.enchancement.strafe:key.keyboard.left.control
 key_key.entityculling.toggle:key.keyboard.unknown
 key_key.fabricskyboxes.toggle:key.keyboard.unknown
-key_key.fabricskyboxes.toggle.debug_hud:key.keyboard.f12
+key_key.fabricskyboxes.toggle.debug_hud:key.keyboard.unknown
 key_keybind.invmove.toggleMove:key.keyboard.unknown
 key_key.jade.config:key.keyboard.unknown
 key_key.jade.show_overlay:key.keyboard.unknown
@@ -182,7 +182,7 @@ key_supplementaries.keybind.quiver:key.keyboard.k
 key_key.origins.primary_active:key.keyboard.g
 key_key.origins.secondary_active:key.keyboard.unknown
 key_key.origins.view_origin:key.keyboard.o
-key_key.presencefootsteps.settings:key.keyboard.f10
+key_key.presencefootsteps.settings:key.keyboard.unknown
 key_key.presencefootsteps.toggle:key.keyboard.unknown
 key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
 key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
