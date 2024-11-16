@@ -188,6 +188,7 @@
     },
     "sugar_cube": {
       "enabled": true,
+      "dissolve_in_rain": true,
       "horse_speed_duration": 10
     },
     "planter": {
@@ -352,6 +353,7 @@
     "dispensers": true,
     "debug_save_dynamic_pack": false,
     "server_protection": false,
+    "sanity_checks_messages": true,
     "red_merchant_spawn_multiplier": 1.0
   },
   "tweaks": {
