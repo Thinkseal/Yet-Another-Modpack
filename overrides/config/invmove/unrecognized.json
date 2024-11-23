@@ -19,7 +19,8 @@
     "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
     "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
-    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true
+    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
+    "dev.emi.emi.screen.RecipeScreen": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
@@ -31,6 +32,7 @@
     "vazkii.patchouli.client.book.gui.GuiBookLanding": true,
     "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
-    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true
+    "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
+    "dev.emi.emi.screen.RecipeScreen": true
   }
 }
