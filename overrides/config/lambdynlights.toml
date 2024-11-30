@@ -70,6 +70,7 @@
 
 			[light_sources.settings.entities.promenade]
 				sunken_skeleton = true
+				capybara = true
 				duck = true
 				lush_creeper = true
 
