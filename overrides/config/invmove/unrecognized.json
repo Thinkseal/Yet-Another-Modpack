@@ -20,7 +20,8 @@
     "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
     "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
-    "dev.emi.emi.screen.RecipeScreen": true
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "folk.sisby.antique_atlas.gui.AtlasScreen": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
@@ -33,6 +34,7 @@
     "net.mehvahdjukaar.supplementaries.client.screens.TrappedPresentScreen": true,
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
     "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
-    "dev.emi.emi.screen.RecipeScreen": true
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "folk.sisby.antique_atlas.gui.AtlasScreen": true
   }
 }

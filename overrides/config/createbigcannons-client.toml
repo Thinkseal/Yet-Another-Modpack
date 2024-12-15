@@ -25,6 +25,8 @@
 	#- Cannon smoke
 	#- Adaptive debris particles (splinters, leaves, glass shards)
 	useShaderCompatibleGraphics = false
+	#.
+	highlightFuzeInputOnShellBlocks = true
 
 	#.
 	#Fluid Shell Clouds

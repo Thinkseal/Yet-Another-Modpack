@@ -1,6 +1,6 @@
 {
 	"version": 2,
-	"enableBridgingAssist": false,
+	"enableBridgingAssist": true,
 	"onlyBridgeWhenCrouched": false,
 	"supportedBridgeAxes": "BOTH",
 	"supportedBridgeAxesWhenCrouched": "FALLBACK",
