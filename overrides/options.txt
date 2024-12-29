@@ -37,11 +37,11 @@ simulationDistance:12
 entityDistanceScaling:4.0
 guiScale:0
 particles:0
-maxFps:260
+maxFps:120
 graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0
-biomeBlendRadius:7
+biomeBlendRadius:6
 renderClouds:"true"
 resourcePacks:["visualoverhaul:rounddiscs","vanilla","continuity:default","fabric","Moonlight Mods Dynamic Assets","wilderwild:wilder_main_menu"]
 incompatibleResourcePacks:["visualoverhaul:rounddiscs"]
@@ -83,6 +83,7 @@ showAutosaveIndicator:true
 allowServerListing:true
 onlyShowSecureChat:false
 panoramaScrollSpeed:1.0
+debugifyTelemetry:0
 telemetryOptInExtra:false
 onboardAccessibility:false
 key_key.attack:key.mouse.left
@@ -136,6 +137,8 @@ key_key.crawl:key.keyboard.unknown
 key_create.keyinfo.toolmenu:key.keyboard.left.alt
 key_create.keyinfo.toolbelt:key.keyboard.left.alt
 key_create.keyinfo.ponder:key.keyboard.w
+key_key.createbigcannons.pitch_mode:key.keyboard.c
+key_key.createbigcannons.fire_controlled_cannon:key.mouse.left
 key_key.deeperdarker.boost:key.keyboard.b
 key_key.deeperdarker.transmit:key.keyboard.unknown
 key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.l
