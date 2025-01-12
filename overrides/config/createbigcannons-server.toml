@@ -57,6 +57,8 @@
 	#No Damage - projectiles will not destroy anything they hit, and will only deal entity damage. Explosive projectiles will only harm entities on detonation.
 	#Allowed Values: ALL_DAMAGE, NO_EXPLOSIVE_DAMAGE, NO_DAMAGE
 	damageRestriction = "ALL_DAMAGE"
+	#.
+	munitionBlocksCanExplode = true
 
 	#.
 	#Grouped Munitions
@@ -107,6 +109,15 @@
 		#Chance that the Impact Fuze/Delayed Impact Fuze will detonate on hitting something. 0 is 0% (never), 1 is 100% (always).
 		#Range: 0.0 ~ 1.0
 		impactFuzeDetonationChance = 0.6700000166893005
+		#.
+		#Scale of the area covered by the Proximity Fuze. Larger number means wider area covered
+		#Range: 1 ~ 10
+		proximityFuzeScale = 5
+		#.
+		#[in Blocks]
+		#Spacing of the detection points of the Proximity Fuze.
+		#Range: 0.5 ~ 2.0
+		proximityFuzeSpacing = 1.5
 
 	#.
 	#Autocannon Munitions
@@ -125,6 +136,14 @@
 		#.
 		#Allowed Values: NONE, LONG, SHORT
 		trailType = "SHORT"
+
+	#.
+	#Damp Big Cannon Propellant
+	[munitions.dampBigCannonPropellant]
+		#.
+		dampPropellantBlocksStartingIgnition = true
+		#.
+		dampPropellantWeakensPropellant = true
 
 #.
 #These values affect the characteristics of cannon materials and cannon structures
