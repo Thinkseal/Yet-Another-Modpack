@@ -34,14 +34,14 @@ highContrast:false
 gamma:1.0
 renderDistance:12
 simulationDistance:12
-entityDistanceScaling:4.0
+entityDistanceScaling:5.0
 guiScale:0
 particles:0
 maxFps:120
 graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0
-biomeBlendRadius:6
+biomeBlendRadius:5
 renderClouds:"true"
 resourcePacks:["visualoverhaul:rounddiscs","vanilla","continuity:default","fabric","Moonlight Mods Dynamic Assets","wilderwild:wilder_main_menu"]
 incompatibleResourcePacks:["visualoverhaul:rounddiscs"]

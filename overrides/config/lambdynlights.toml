@@ -35,6 +35,7 @@
 				vindicator = true
 				horse = true
 				evoker = true
+				mooshroom = true
 				glow_squid = true
 				squid = true
 				creeper = true
@@ -79,6 +80,7 @@
 				jellyfish = true
 				scorched = true
 				crab = true
+				tumbleweed = true
 
 			[light_sources.settings.entities.friendsandfoes]
 				glare = true
@@ -88,5 +90,6 @@
 				crab = true
 
 			[light_sources.settings.entities.biomeswevegone]
+				oddion = true
 				man_o_war = true
 
