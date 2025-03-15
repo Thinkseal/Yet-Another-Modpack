@@ -1,11 +1,10 @@
 {
   "splashes": true,
+  "splashThreshold": 0.3,
   "flowingWaterSplashingDensity": 50,
   "cascades": true,
   "cascadeCloudDensity": 1.0,
   "cascadeMistDensity": 1.0,
-  "cascadeSoundsVolumeMultiplier": 30,
-  "cascadeSoundDistanceBlocks": 150,
   "shouldFlowingWaterSpawnParticlesOnFirstTick": true,
   "lapisBlockUpdateParticleChance": 1.0,
   "rainRippleDensity": 1,
@@ -15,6 +14,7 @@
   "glowSquidHypnotize": "ATTRACT",
   "allayTrails": "BOTH",
   "goldenAllays": true,
+  "screenShakeIntensity": 1.0,
   "wardenScreenShake": true,
   "sonicBoomScreenShake": true,
   "ravagerScreenShake": true,
@@ -25,9 +25,15 @@
   "eyesInTheDark": "HALLOWEEN",
   "improvedFireballs": true,
   "improvedDragonFireballsAndBreath": true,
-  "improvedSpectralArrows": true,
   "improvedGlowSquidParticles": true,
+  "spectralArrowTrails": "BOTH",
   "sculkDustDensity": 100.0,
   "cosmetics": "ENABLE",
-  "ultrakill": false
+  "ultrakill": false,
+  "cascadeSoundsVolume": 30,
+  "cascadeSoundDistanceBlocks": 150,
+  "windAmbienceVolume": 100,
+  "waterAmbienceVolume": 100,
+  "foliageAmbienceVolume": 100,
+  "animalAmbienceVolume": 100
 }
