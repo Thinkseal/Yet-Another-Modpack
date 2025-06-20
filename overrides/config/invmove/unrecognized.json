@@ -21,7 +21,8 @@
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
     "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
     "dev.emi.emi.screen.RecipeScreen": true,
-    "folk.sisby.antique_atlas.gui.AtlasScreen": true
+    "folk.sisby.antique_atlas.gui.AtlasScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
@@ -35,6 +36,7 @@
     "juuxel.adorn.client.gui.screen.KitchenCupboardScreen": true,
     "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
     "dev.emi.emi.screen.RecipeScreen": true,
-    "folk.sisby.antique_atlas.gui.AtlasScreen": true
+    "folk.sisby.antique_atlas.gui.AtlasScreen": true,
+    "mezz.jei.gui.recipes.RecipesGui": true
   }
 }

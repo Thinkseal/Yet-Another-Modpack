@@ -122,6 +122,10 @@ key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_key.cosmetica.customise:key.keyboard.right.shift
 key_key.cosmetica.snipe:key.mouse.middle
+key_key.ae2.wireless_terminal:key.keyboard.unknown
+key_key.ae2.portable_item_cell:key.keyboard.unknown
+key_key.ae2.portable_fluid_cell:key.keyboard.unknown
+key_key.ae2.guide:key.keyboard.g
 key_key.amethyst_imbuement.spell_key:key.keyboard.backslash
 key_key.amethyst_imbuement.vein_mine_key:key.keyboard.unknown
 key_key.amethyst_imbuement.sniper_bow_key:key.keyboard.equal
