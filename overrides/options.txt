@@ -34,7 +34,7 @@ highContrast:false
 gamma:1.0
 renderDistance:12
 simulationDistance:12
-entityDistanceScaling:2.5
+entityDistanceScaling:2.0
 guiScale:0
 particles:0
 maxFps:120
