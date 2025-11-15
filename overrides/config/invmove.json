@@ -9,12 +9,21 @@
     "sneak": "Maintain",
     "dismount": false,
     "textFieldDisables": true,
-    "unrecognizedScreenDefault": true
+    "unrecognizedScreenDefault": true,
+    "sneak_disallowed": "Maintain",
+    "sneak_flying": "Pressed"
   },
   "background": {
     "enable": true,
     "hideOnPause": "Show",
     "unrecognizedScreenDefault": true
   },
-  "allowedKeysOverrides": {}
+  "allowedKeysOverrides": {
+    "key.do_a_barrel_roll.pitch_up": true,
+    "key.do_a_barrel_roll.pitch_down": true,
+    "key.do_a_barrel_roll.roll_right": true,
+    "key.do_a_barrel_roll.roll_left": true,
+    "key.do_a_barrel_roll.yaw_left": true,
+    "key.do_a_barrel_roll.yaw_right": true
+  }
 }

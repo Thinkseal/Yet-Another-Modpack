@@ -1,7 +1,7 @@
 {
   "initialZoom": 4,
-  "zoomInTime": 1.0,
-  "zoomOutTime": 0.5,
+  "zoomInTime": 0.5,
+  "zoomOutTime": 0.4,
   "zoomInTransition": "ease_out_exp",
   "zoomOutTransition": "ease_out_exp",
   "affectHandFov": true,

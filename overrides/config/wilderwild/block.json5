@@ -34,7 +34,7 @@
 	},
 	"snowlogging": {
 		"snowlogging": true,
-		"snowlogWalls": false,
+		"snowlogWalls": true,
 		"naturalSnowlogging": true,
 	},
 	"fire": {

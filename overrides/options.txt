@@ -35,7 +35,7 @@ gamma:1.0
 renderDistance:12
 simulationDistance:12
 entityDistanceScaling:2.0
-guiScale:0
+guiScale:2
 particles:0
 maxFps:120
 graphicsMode:1
@@ -228,6 +228,7 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
 soundCategory_master:0.36235735
 soundCategory_music:0.021008866
 soundCategory_record:1.0

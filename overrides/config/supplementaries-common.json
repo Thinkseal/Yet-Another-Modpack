@@ -133,7 +133,7 @@
     },
     "cannon": {
       "enabled": true,
-      "explode_tnt": true,
+      "explode_tnt": "IGNITE",
       "fire_power": 0.6,
       "fuse_time": 40,
       "cooldown": 60,
@@ -286,6 +286,7 @@
       "use_without_slow": true,
       "slots": 6,
       "quiver_skeleton_spawn_chance": 0.03,
+      "quiver_skeleton_spawn_affected_by_local_difficulty": true,
       "only_works_in_curio": false,
       "quiver_pickup": true
     },
@@ -340,10 +341,10 @@
       "unrestricted_enderman_intercept": true,
       "allow_buckets": true,
       "damageable_damage": 0.5,
-      "allow_splash_potions": false,
-      "allow_bombs": false,
-      "allow_fire_charges": false,
-      "allow_snowballs": false,
+      "allow_splash_potions": true,
+      "allow_bombs": true,
+      "allow_fire_charges": true,
+      "allow_snowballs": true,
       "allow_enderpearls": false
     },
     "antique_ink": {
@@ -355,7 +356,7 @@
     "confetti_popper": true
   },
   "general": {
-    "creative_tab": false,
+    "creative_tab": true,
     "dispensers": true,
     "debug_save_dynamic_pack": false,
     "server_protection": false,
@@ -433,7 +434,6 @@
     "slimed_effect": {
       "enabled": true,
       "throwable_slimeballs": true,
-      "overlay": true,
       "hinders_jump": "NORMAL_DIFFICULTY",
       "duration": 300,
       "chance_per_slime_size": 0.15

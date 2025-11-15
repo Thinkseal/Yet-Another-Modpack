@@ -25,7 +25,7 @@
 	"crab": {
 		"spawnCrabs": true,
 		"crabSpawnCap": 25,
-		"reachAffectsAttack": false,
+		"reachAffectsAttack": true,
 	},
 	"ostrich": {
 		"spawnOstriches": true,

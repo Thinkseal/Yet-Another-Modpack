@@ -1,5 +1,10 @@
 {
   "toggle_mod": true,
   "animation_speed": 250,
-  "curve_points": []
+  "curve_points": [
+    [
+      0.15866089,
+      0.8088478
+    ]
+  ]
 }

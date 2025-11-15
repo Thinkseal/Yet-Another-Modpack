@@ -16,7 +16,23 @@
     "minecraft:the_end",
     "minecraft:the_nether"
   ],
-  "leafSettings": {},
+  "leafSettings": {
+    "biomeswevegone:orange_spruce_leaves": {
+      "spawnRateFactor": 1.0,
+      "isConiferBlock": true,
+      "spawnBreakingLeaves": true
+    },
+    "biomeswevegone:pine_leaves": {
+      "spawnRateFactor": 1.0,
+      "isConiferBlock": true,
+      "spawnBreakingLeaves": true
+    },
+    "promenade:snowy_spruce_leaves": {
+      "spawnRateFactor": 1.0,
+      "isConiferBlock": true,
+      "spawnBreakingLeaves": true
+    }
+  },
   "leafSpawners": [],
   "fallSpawnRateFactor": 1.8,
   "winterSpawnRateFactor": 0.1,
