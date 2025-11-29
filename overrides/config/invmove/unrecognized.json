@@ -22,7 +22,8 @@
     "me.fzzyhmstrs.amethyst_imbuement.screen.ImbuingTableScreen": true,
     "dev.emi.emi.screen.RecipeScreen": true,
     "folk.sisby.antique_atlas.gui.AtlasScreen": true,
-    "mezz.jei.gui.recipes.RecipesGui": true
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "com.simibubi.create.foundation.ponder.ui.PonderUI": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
