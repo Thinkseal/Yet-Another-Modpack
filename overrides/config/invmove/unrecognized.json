@@ -23,7 +23,8 @@
     "dev.emi.emi.screen.RecipeScreen": true,
     "folk.sisby.antique_atlas.gui.AtlasScreen": true,
     "mezz.jei.gui.recipes.RecipesGui": true,
-    "com.simibubi.create.foundation.ponder.ui.PonderUI": true
+    "com.simibubi.create.foundation.ponder.ui.PonderUI": true,
+    "net.createmod.ponder.foundation.ui.PonderUI": true
   },
   "hideBackground": {
     "moriyashiine.enchancement.client.screen.EnchantingTableScreen": true,
