@@ -43,7 +43,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:5
 renderClouds:"true"
-resourcePacks:["visualoverhaul:rounddiscs","vanilla","continuity:default","fabric","Moonlight Mods Dynamic Assets","wilderwild:wilder_main_menu"]
+resourcePacks:["create:dynamic_data","visualoverhaul:rounddiscs","vanilla","continuity:default","fabric","Moonlight Mods Dynamic Assets","wilderwild:wilder_main_menu"]
 incompatibleResourcePacks:["visualoverhaul:rounddiscs"]
 lastServer:localhost
 lang:en_us

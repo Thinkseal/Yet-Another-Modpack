@@ -57,3 +57,13 @@ emptyHandling = "EMPTY"
 	"minecraft:start/village_snowy" = true
 	"minecraft:start/village_savanna" = true
 	"minecraft:start/village_plains" = true
+
+# Options to adjust map behaviour for custom or modified dimensions.
+[dimensions]
+
+	# Cycle order and coordinate scales of each dimension.
+	# If not 0, the relative position of the player will be shown.
+	[dimensions.scales]
+		"minecraft:overworld" = 8
+		"minecraft:the_nether" = 1
+		"minecraft:the_end" = 0

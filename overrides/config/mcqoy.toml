@@ -12,6 +12,23 @@ medicalStatus = "I think, pretty good!"
 # default: 3000000000000
 galaxiesLikeThis = 3000000000000
 
+[uniform]
+	# Damned blinking lights.
+	# matches r'#[0-9A-Fa-f]{8}'
+	# default: #AAF75866
+	communicator = "#AAF75866"
+	# Hands off, I got that one at the academy!
+	# all(matches r'#[0-9A-Fa-f]{6}')
+	closet = ["#003366", "#ffffff", "#4B9ECF"]
+
+	# Circa '2265
+	# all(matches r'#[0-9A-Fa-f]{6}')
+	[uniform.divisionUniforms]
+		Command = "#CAA354"
+		Sciences = "#003366"
+		Medical = "#4B9ECF"
+		Operations = "#B20000"
+
 # "Damn it, man!"
 [professions]
 	"old country doctor" = true
